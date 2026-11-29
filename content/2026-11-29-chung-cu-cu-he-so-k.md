@@ -36,7 +36,7 @@ Rõ ràng cái hệ số K khi lắp vào nhiều tình huống thì cũng có c
 - Dự thảo Luật Nhà ở (Lần 1, cập nhật 07/07/2026, chưa thông qua): Điều 106 khoản 7 điểm a, Điều 107 khoản 1 điểm đ, Điều 108 khoản 1 điểm a. Số điều của bản cuối khác (Dân trí dẫn Điều 113, 114).
 
 ## ẢNH
-Canvas Claude Design "FB visuals — Long", artboard 261129-chung-cu-cu-he-so-k: [mở artboard](https://claude.ai/artifact/CPN5CqS1R3Tw5LcgKpffW5#artboard-261129-chung-cu-cu-he-so-k) (tiêu đề "Bốn lựa chọn, đều đi qua một hệ số"; 4 ô hình thức bồi thường đi vào ô đỏ "K"; không footer).
+Canvas Claude Design "FB visuals — Long", artboard 261129-chung-cu-cu-he-so-k: [mở artboard](https://claude.ai/artifact/CPN5CqS1R3Tw5LcgKpffW5#artboard-261129-chung-cu-cu-he-so-k) (tiêu đề "4 lựa chọn, 1 điểm nghẽn"; 4 ô hình thức bồi thường đi vào ô đỏ "K"; không footer). PNG: photo/261129-chung-cu-cu-he-so-k.png.
 
 ## GHI CHÚ
 
