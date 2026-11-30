@@ -12,10 +12,10 @@ Skill `/video-creator` đọc file này TRƯỚC khi chọn case (để tránh t
 | Tập | Ngày làm | Thư mục | Công ty | Sự kiện / chủ đề | Case thư viện | Góc kể (twist) | Bài học | Trạng thái |
 |---|---|---|---|---|---|---|---|---|
 | CASE #01 | 2026-11-30 | `261130-case01-microsoft-apple/` | Microsoft, Apple | Microsoft đầu tư 150 triệu USD vào Apple (06.08.1997) | pb-case-studies #29 | Tiền không phải thứ cứu Apple — điều khoản (QuickTime, Office cho Mac, độc quyền) mới là thứ quyết định | Đàm phán: hỏi vì sao đối phương không thể bỏ đi | Đã hẹn giờ FB + IG (bản miền Nam; video đăng mang nhãn cũ "CASE FILE #01") |
+| CASE #02 | 2026-11-30 | `261130-case02-starbucks-bank/` | Starbucks | Starbucks giữ tiền khách nạp trước (thẻ/app) như một "ngân hàng" lãi suất 0%; breakage ghi vào doanh thu | pb-case-studies #131 | Tưởng Starbucks sống nhờ cà phê — thật ra họ giữ gần 1,7 tỷ USD tiền của khách, không trả lãi | Biết mình thực sự đang kinh doanh ngành gì | Đã dựng xong, chờ Long hẹn giờ FB + IG (bản miền Nam) |
 
 ## Ý tưởng đã cân nhắc, chưa làm
 
 | Công ty | Sự kiện / chủ đề | Case thư viện | Ghi chú |
 |---|---|---|---|
-| Starbucks | Starbucks vận hành như một "ngân hàng" nhờ tiền nạp trước của khách | pb-case-studies #131 | Claude gợi ý cho tập 2 (30.11.2026) |
 | DJI, GoPro | DJI dùng ngàm GoPro để vào thị trường rồi đánh bại GoPro | pb-case-studies #7 | Chọn đầu tiên rồi đổi sang Microsoft × Apple vì Long muốn thương hiệu quen với khán giả Việt hơn |
