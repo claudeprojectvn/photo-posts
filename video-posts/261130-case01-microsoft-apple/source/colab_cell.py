@@ -18,7 +18,7 @@ for v in SAMPLES:
         print("sample", v, "ok", flush=True)
     except Exception as e:
         print("sample", v, "skip", e)
-with zipfile.ZipFile("CaseFile01_voice.zip", "w", zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile("Case01_voice.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(os.listdir("voice")):
         z.write("voice/" + f, f)
-print("ZIP_DONE", os.path.getsize("CaseFile01_voice.zip"))
+print("ZIP_DONE", os.path.getsize("Case01_voice.zip"))

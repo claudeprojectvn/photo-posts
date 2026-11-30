@@ -1,0 +1,21 @@
+# Sổ theo dõi video — kênh "Câu chuyện Kinh doanh"
+
+Skill `/video-creator` đọc file này TRƯỚC khi chọn case (để tránh trùng và lấy số tập kế tiếp) và cập nhật nó SAU khi lưu tập mới.
+
+**Quy tắc chống trùng**
+- Trùng = cùng công ty **và** cùng sự kiện/thương vụ → không làm lại (trừ khi Long yêu cầu rõ làm phần 2, góc kể khác).
+- Cùng công ty, sự kiện khác → được, nhưng báo Long trước.
+- Cùng cơ chế/bài học (cột "Bài học") với một tập trong vòng 5 tập gần nhất → báo Long để tránh kênh lặp ý.
+
+## Đã làm
+
+| Tập | Ngày làm | Thư mục | Công ty | Sự kiện / chủ đề | Case thư viện | Góc kể (twist) | Bài học | Trạng thái |
+|---|---|---|---|---|---|---|---|---|
+| CASE #01 | 2026-11-30 | `261130-case01-microsoft-apple/` | Microsoft, Apple | Microsoft đầu tư 150 triệu USD vào Apple (06.08.1997) | pb-case-studies #29 | Tiền không phải thứ cứu Apple — điều khoản (QuickTime, Office cho Mac, độc quyền) mới là thứ quyết định | Đàm phán: hỏi vì sao đối phương không thể bỏ đi | Đã hẹn giờ FB + IG (bản miền Nam; video đăng mang nhãn cũ "CASE FILE #01") |
+
+## Ý tưởng đã cân nhắc, chưa làm
+
+| Công ty | Sự kiện / chủ đề | Case thư viện | Ghi chú |
+|---|---|---|---|
+| Starbucks | Starbucks vận hành như một "ngân hàng" nhờ tiền nạp trước của khách | pb-case-studies #131 | Claude gợi ý cho tập 2 (30.11.2026) |
+| DJI, GoPro | DJI dùng ngàm GoPro để vào thị trường rồi đánh bại GoPro | pb-case-studies #7 | Chọn đầu tiên rồi đổi sang Microsoft × Apple vì Long muốn thương hiệu quen với khán giả Việt hơn |

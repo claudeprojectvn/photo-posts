@@ -1,11 +1,13 @@
-# Case File #01 — Microsoft "cứu" Apple năm 1997
+# Case #01 — Microsoft "cứu" Apple năm 1997
 
 Short video dọc 1080×1920 cho kênh faceless FB (giọng Việt, phong cách nghiêm túc). Dựng ngày 30.11.2026.
 
 | File | Giọng | Độ dài | Ghi chú |
 |---|---|---|---|
-| `261130-casefile01-microsoft-apple_MienNam.mp4` | Thái Sơn (miền Nam), tốc độ ×1,08 | 89 s | **Bản đăng thử** |
-| `261130-casefile01-microsoft-apple_MienBac.mp4` | Anh Khôi (miền Bắc), tốc độ gốc | 82 s | Bản lưu |
+| `261130-case01-microsoft-apple_MienNam.mp4` | Thái Sơn (miền Nam), tốc độ ×1,08 | 89 s | **Bản đăng thử** |
+| `261130-case01-microsoft-apple_MienBac.mp4` | Anh Khôi (miền Bắc), tốc độ gốc | 82 s | Bản lưu |
+
+Nhãn series trên video: "CASE #01" (đổi từ "CASE FILE #01" ngày 30.11.2026; bản đã hẹn giờ đăng trên FB/IG vẫn mang nhãn cũ).
 
 Thông số xuất: H.264 High, 30 fps, yuv420p, AAC 48 kHz 192 kbps, loudness −14 LUFS, `+faststart`.
 
@@ -13,7 +15,7 @@ Thông số xuất: H.264 High, 30 fps, yuv420p, AAC 48 kHz 192 kbps, loudness �
 "Microsoft dùng 150 triệu đô cứu Apple năm 1997 như thế nào?" — tên hai hãng là khối chữ âm bản (không dùng logo), mũi tên đỏ "$150 TRIỆU". Chọn ảnh bìa ở khoảng giây thứ 1.
 
 ## Kịch bản (10 cảnh)
-Lời đọc đầy đủ: `source/LoiDoc_CaseFile01_vieneu.txt`.
+Lời đọc đầy đủ: `source/LoiDoc_Case01_vieneu.txt`.
 1. Hook — 150 triệu đô, đối thủ lớn nhất, "như thế nào?"
 2. Apple lỗ 1,04 tỷ USD (năm TC 1997); "90 ngày tới lúc vỡ nợ" — lời Jobs kể lại
 3. Twist: Apple còn hơn 1 tỷ tiền mặt → 150 triệu < 1/6 → tiền không phải thứ cứu Apple
@@ -42,4 +44,4 @@ VieNeu-TTS v3 Turbo (code + model Apache-2.0; model card cho phép dùng audio t
 - `voice/samples/` — câu mở đầu đọc bằng 6 giọng khác
 
 ## Dựng lại
-Trong `source/`: `render.py` (hình + phụ đề, mỗi cảnh một file), `audio.py` (nhạc nền + SFX tự soạn, không dùng nhạc bên thứ ba), `timing.py` (khớp độ dài cảnh/phụ đề theo giọng). Đặt 10 file giọng vào `voice/` cạnh script → `python3 timing.py && python3 render.py all && python3 audio.py` → ghép (concat) và trộn nhạc ducking dưới giọng, loudnorm −14 LUFS.
+Trong `source/`: `build.sh` (dựng trọn một bản giọng), `render.py` (hình + phụ đề, mỗi cảnh một file), `audio.py` (nhạc nền + SFX tự soạn, không dùng nhạc bên thứ ba), `timing.py` (khớp độ dài cảnh/phụ đề theo giọng). Đặt 10 file giọng vào `voice/` cạnh script → `python3 timing.py && python3 render.py all && python3 audio.py` → ghép (concat) và trộn nhạc ducking dưới giọng, loudnorm −14 LUFS.

@@ -38,7 +38,7 @@ def base(fi):
     im = GRAINS[(fi // 3) % 3].copy()
     d = ImageDraw.Draw(im)
     d.rectangle((72, 238, 84, 284), fill=RED)
-    d.text((104, 236), "CASE FILE #01", font=F('xb', 38), fill=WHITE)
+    d.text((104, 236), "CASE #01", font=F('xb', 38), fill=WHITE)
     d.text((104, 284), "Microsoft × Apple, 1997", font=F('med', 30), fill=MG)
     return im, d
 
