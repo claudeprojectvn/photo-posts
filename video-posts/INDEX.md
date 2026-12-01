@@ -13,9 +13,11 @@ Skill `/video-creator` đọc file này TRƯỚC khi chọn case (để tránh t
 |---|---|---|---|---|---|---|---|---|
 | CASE #01 | 2026-11-30 | `261130-case01-microsoft-apple/` | Microsoft, Apple | Microsoft đầu tư 150 triệu USD vào Apple (06.08.1997) | pb-case-studies #29 | Tiền không phải thứ cứu Apple — điều khoản (QuickTime, Office cho Mac, độc quyền) mới là thứ quyết định | Đàm phán: hỏi vì sao đối phương không thể bỏ đi | Đã hẹn giờ FB + IG (bản miền Nam; video đăng mang nhãn cũ "CASE FILE #01") |
 | CASE #02 | 2026-11-30 | `261130-case02-starbucks-bank/` | Starbucks | Starbucks giữ tiền khách nạp trước (thẻ/app) như một "ngân hàng" lãi suất 0%; breakage ghi vào doanh thu | pb-case-studies #131 | Tưởng Starbucks sống nhờ cà phê — thật ra họ giữ gần 1,7 tỷ USD tiền của khách, không trả lãi | Biết mình thực sự đang kinh doanh ngành gì | Đã dựng xong, chờ Long hẹn giờ FB + IG (bản miền Nam) |
+| CASE #03 | 2026-12-01 | `261201-case03-intel-inside/` | Intel, AMD | Chương trình co-op "Intel Inside" (1991): Intel trả tới một nửa chi phí quảng cáo cho hãng máy tính in logo Intel, sau khi thua kiện không giữ được tên "386" | pb-case-studies #13 | Tưởng tem do hãng máy tự dán — thật ra Intel trả tiền quảng cáo hộ, và mọi thứ bắt đầu từ một vụ thua kiện về một con số | Trong chuỗi giá trị, ai được khách gọi tên, người đó giữ giá | Đã dựng xong, chờ Long hẹn giờ FB + IG (bản miền Nam) |
 
 ## Ý tưởng đã cân nhắc, chưa làm
 
 | Công ty | Sự kiện / chủ đề | Case thư viện | Ghi chú |
 |---|---|---|---|
-| DJI, GoPro | DJI dùng ngàm GoPro để vào thị trường rồi đánh bại GoPro | pb-case-studies #7 | Chọn đầu tiên rồi đổi sang Microsoft × Apple vì Long muốn thương hiệu quen với khán giả Việt hơn |
+| DJI, GoPro | DJI dùng ngàm GoPro để vào thị trường rồi đánh bại GoPro | pb-case-studies #7 | Chọn đầu tiên rồi đổi sang Microsoft × Apple vì Long muốn thương hiệu quen với khán giả Việt hơn. Đề xuất lại 01.12.2026 (dự phòng cho #03). Lưu ý: thư viện ghi sai — Mavic Pro ra SAU Karma ~1 tuần; Karma bán 16 ngày, ~2.500 máy thì thu hồi |
+| Sony | Walkman (1979): Morita bỏ nút ghi âm, đi ngược research và kỹ sư; bán ~400 triệu máy | pb-case-studies #9 | Đề xuất dự phòng ngày 01.12.2026; hợp khán giả 35+; chưa kiểm chứng số |
