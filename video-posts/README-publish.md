@@ -18,3 +18,5 @@ Mục mẫu trong `items`:
 | YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN | Google Cloud project, OAuth Desktop client, scope youtube.upload |
 
 Lưu ý: repo phải public để Meta tải được video qua raw.githubusercontent.com. Refresh token YouTube hết hạn sau 7 ngày nếu OAuth consent ở trạng thái Testing → chuyển "In production" trước khi tạo token. Token IG/FB dài hạn ~60 ngày, cần gia hạn.
+
+> **Ghi chú (02/12/2026):** YouTube Shorts tạm dừng. Mặc định `targets` chỉ gồm facebook + instagram. Khi nào bật lại YouTube: thêm 3 secret YT_* và đặt `"targets": ["facebook","instagram","youtube"]` cho từng bài.

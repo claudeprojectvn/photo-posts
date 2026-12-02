@@ -148,7 +148,7 @@ def main():
             print("dry-run:", url, "|", caption[:80])
             continue
         res = item.setdefault("results", {})
-        for plat in item.get("targets", ["facebook", "instagram", "youtube"]):
+        for plat in item.get("targets", ["facebook", "instagram"]):
             if plat in res:  # đã đăng nền tảng này rồi → không đăng lại
                 continue
             try:
@@ -164,7 +164,7 @@ def main():
                 failed = True
                 item.setdefault("errors", {})[plat] = str(e)[:500]
                 print(f"  LỖI {plat}: {e}", file=sys.stderr)
-        if all(p in res for p in item.get("targets", ["facebook", "instagram", "youtube"])):
+        if all(p in res for p in item.get("targets", ["facebook", "instagram"])):
             item["status"] = "posted"
             item.pop("errors", None)
     json.dump(q, open(a.queue, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
