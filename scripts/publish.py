@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Đăng video dọc lên Facebook Reels, Instagram Reels, YouTube Shorts bằng API chính thức.
+Chạy trong GitHub Actions (secrets lấy từ biến môi trường). TikTok + Substack đi qua Buffer, không nằm ở đây.
+
+Dùng: publish.py --queue video-posts/queue.json [--dry-run]
+"""
+import argparse, json, os, sys, time, datetime as dt
+import urllib.request, urllib.parse, urllib.error
+
+GRAPH = "https://graph.facebook.com/v25.0"
+RAW = "https://raw.githubusercontent.com/{repo}/{branch}/{path}"
+
+
+def http(method, url, data=None, headers=None, form=False, timeout=120):
+    headers = dict(headers or {})
+    body = None
+    if data is not None:
+        if form:
+            body = urllib.parse.urlencode(data).encode()
+            headers.setdefault("Content-Type", "application/x-www-form-urlencoded")
+        elif isinstance(data, (bytes, bytearray)):
+            body = data
+        else:
+            body = json.dumps(data).encode()
+            headers.setdefault("Content-Type", "application/json")
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            raw = r.read()
+            return r.status, (json.loads(raw) if raw[:1] in b"{[" else raw), r.headers
+    except urllib.error.HTTPError as e:
+        raw = e.read()
+        try:
+            return e.code, json.loads(raw), e.headers
+        except Exception:
+            return e.code, raw, e.headers
+
+
+def need(*names):
+    miss = [n for n in names if not os.environ.get(n)]
+    if miss:
+        raise RuntimeError("Thiếu secret: " + ", ".join(miss))
+    return [os.environ[n] for n in names]
+
+
+# ---------- Facebook Reels (Page) ----------
+def post_facebook(video_url, caption):
+    page_id, token = need("FB_PAGE_ID", "FB_PAGE_TOKEN")
+    s, r, _ = http("POST", f"{GRAPH}/{page_id}/video_reels",
+                   {"upload_phase": "start", "access_token": token}, form=True)
+    if s != 200:
+        raise RuntimeError(f"FB start: {s} {r}")
+    vid = r["video_id"]
+    # Meta tải video từ URL công khai
+    s, r, _ = http("POST", f"https://rupload.facebook.com/video-upload/v25.0/{vid}",
+                   headers={"Authorization": f"OAuth {token}", "file_url": video_url})
+    if s != 200:
+        raise RuntimeError(f"FB upload: {s} {r}")
+    s, r, _ = http("POST", f"{GRAPH}/{page_id}/video_reels",
+                   {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                    "description": caption, "access_token": token}, form=True)
+    if s != 200:
+        raise RuntimeError(f"FB finish: {s} {r}")
+    return vid
+
+
+# ---------- Instagram Reels ----------
+def post_instagram(video_url, caption):
+    ig_id, token = need("IG_USER_ID", "IG_TOKEN")
+    s, r, _ = http("POST", f"{GRAPH}/{ig_id}/media",
+                   {"media_type": "REELS", "video_url": video_url, "caption": caption,
+                    "share_to_feed": "true", "access_token": token}, form=True)
+    if s != 200:
+        raise RuntimeError(f"IG container: {s} {r}")
+    cid = r["id"]
+    for _ in range(40):  # tối đa ~10 phút
+        time.sleep(15)
+        s, r, _ = http("GET", f"{GRAPH}/{cid}?fields=status_code&access_token={token}")
+        code = r.get("status_code") if isinstance(r, dict) else None
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"IG container {code}: {r}")
+    else:
+        raise RuntimeError("IG: hết thời gian chờ xử lý video")
+    s, r, _ = http("POST", f"{GRAPH}/{ig_id}/media_publish",
+                   {"creation_id": cid, "access_token": token}, form=True)
+    if s != 200:
+        raise RuntimeError(f"IG publish: {s} {r}")
+    return r["id"]
+
+
+# ---------- YouTube Shorts ----------
+def yt_access_token():
+    cid, secret, refresh = need("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
+    s, r, _ = http("POST", "https://oauth2.googleapis.com/token",
+                   {"client_id": cid, "client_secret": secret,
+                    "refresh_token": refresh, "grant_type": "refresh_token"}, form=True)
+    if s != 200:
+        raise RuntimeError(f"YT token: {s} {r} (refresh token hết hạn? xem README-publish.md)")
+    return r["access_token"]
+
+
+def post_youtube(video_path, title, description, tags):
+    at = yt_access_token()
+    meta = {"snippet": {"title": title[:100], "description": description, "tags": tags,
+                        "categoryId": "27", "defaultLanguage": "vi"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+    size = os.path.getsize(video_path)
+    s, r, h = http("POST",
+                   "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                   meta, headers={"Authorization": f"Bearer {at}",
+                                  "X-Upload-Content-Length": str(size),
+                                  "X-Upload-Content-Type": "video/mp4"})
+    if s != 200:
+        raise RuntimeError(f"YT init: {s} {r}")
+    loc = h["Location"]
+    with open(video_path, "rb") as f:
+        data = f.read()
+    s, r, _ = http("PUT", loc, data, headers={"Content-Type": "video/mp4"}, timeout=600)
+    if s not in (200, 201):
+        raise RuntimeError(f"YT upload: {s} {r}")
+    return r["id"]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--queue", required=True)
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    repo = os.environ.get("GITHUB_REPOSITORY", "claudeprojectvn/photo-posts")
+    branch = os.environ.get("PUBLISH_BRANCH", "main")
+    root = os.path.dirname(os.path.dirname(os.path.abspath(a.queue)))
+    q = json.load(open(a.queue, encoding="utf-8"))
+    now = dt.datetime.now(dt.timezone.utc)
+    failed = False
+    for item in q["items"]:
+        if item.get("status") != "scheduled":
+            continue
+        due = dt.datetime.fromisoformat(item["publish_at"])
+        if due > now:
+            continue
+        vpath = os.path.join(root, item["video"])
+        caption = open(os.path.join(root, item["caption_file"]), encoding="utf-8").read().strip()
+        url = RAW.format(repo=repo, branch=branch, path=urllib.parse.quote(item["video"]))
+        print(f"== {item['id']} ({item['video']}) due {item['publish_at']}")
+        if a.dry_run:
+            print("dry-run:", url, "|", caption[:80])
+            continue
+        res = item.setdefault("results", {})
+        for plat in item.get("targets", ["facebook", "instagram", "youtube"]):
+            if plat in res:  # đã đăng nền tảng này rồi → không đăng lại
+                continue
+            try:
+                if plat == "facebook":
+                    res[plat] = post_facebook(url, caption)
+                elif plat == "instagram":
+                    res[plat] = post_instagram(url, caption)
+                elif plat == "youtube":
+                    tags = [w.lstrip("#") for w in caption.split() if w.startswith("#")][:15]
+                    res[plat] = post_youtube(vpath, item["yt_title"], caption, tags)
+                print(f"  OK {plat}: {res[plat]}")
+            except Exception as e:  # lỗi 1 nền tảng không chặn nền tảng khác
+                failed = True
+                item.setdefault("errors", {})[plat] = str(e)[:500]
+                print(f"  LỖI {plat}: {e}", file=sys.stderr)
+        if all(p in res for p in item.get("targets", ["facebook", "instagram", "youtube"])):
+            item["status"] = "posted"
+            item.pop("errors", None)
+    json.dump(q, open(a.queue, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

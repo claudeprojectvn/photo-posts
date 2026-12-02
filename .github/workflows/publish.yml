@@ -1,0 +1,44 @@
+name: publish-video-posts
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # mỗi 30 phút, đăng các mục đã đến giờ trong queue.json
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử, không đăng"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Đăng FB / IG / YouTube
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/publish.py --queue video-posts/queue.json --dry-run
+          else
+            python3 scripts/publish.py --queue video-posts/queue.json
+          fi
+      - name: Lưu kết quả vào queue.json
+        if: always()
+        run: |
+          if ! git diff --quiet video-posts/queue.json; then
+            git config user.name "publish-bot"; git config user.email "bot@users.noreply.github.com"
+            git add video-posts/queue.json
+            git commit -m "queue: cập nhật trạng thái đăng"
+            git push
+          fi
