@@ -74,7 +74,7 @@ def crowd(dur):
 
 W_ = whoosh()
 for i, s in enumerate(starts):
-    if i == 0: add(hit(), 0.0, 0.55)
+    if i == 0: add(hit(), 0.0, 0.30)  # quieter so it never masks the first word of the hook
     else: add(W_, s - 0.18, 0.22, pan=(-0.3 if i % 2 else 0.3))
 S = starts
 for at in [A(2, 3.6), A(3, 3.6), A(4, 6.2), A(5, 2.8), A(7, 8.2), A(9, 9.5)]:

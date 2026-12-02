@@ -4,10 +4,15 @@ Short video dọc 1080×1920 cho kênh "Câu chuyện Kinh doanh" (FB + IG). D�
 
 | File | Giọng | Độ dài | Ghi chú |
 |---|---|---|---|
-| `261201-case03-intel-inside_MienNam.mp4` | Thái Sơn (miền Nam), ×1,08 | 93 s | **Bản đăng** |
-| `261201-case03-intel-inside_MienBac.mp4` | Anh Khôi (miền Bắc), tốc độ gốc | 86 s | Bản lưu |
+| `261201-case03-intel-inside_MienNam.mp4` | Thái Sơn (miền Nam), ×1,08 | 94 s | **Bản đăng** (v2, 02.12.2026) |
+| `261201-case03-intel-inside_MienBac.mp4` | Anh Khôi (miền Bắc), tốc độ gốc | 87 s | Bản lưu (v2) |
 
 Thông số: H.264 High, 30 fps, yuv420p. Render CRF 18, sau đó nén lại CRF 21 (video > 90 s) để nhẹ khi push; AAC 48 kHz 192 kbps; −14 LUFS; `+faststart`. Ảnh bìa: `frames/cover.jpg` (giây thứ 1).
+
+## v2 (02.12.2026) — sửa hook theo feedback của Long
+- v1: chữ "Intel" ở đầu câu hook bị nuốt (file TTS bắt đầu ngay giữa âm, không có khoảng lặng; tiếng "hit" mở đầu volume 0,55 đè lên chữ đầu).
+- v2: lời đọc cảnh 1 đổi thành "Hãng Intel trả tới…" (chữ quan trọng không đứng ở âm tiết đầu tiên), tạo lại giọng cảnh 1 (`source/colab_cell_hookfix.py`); `timing.py` cho cảnh 1 lead 0,40 s; `audio.py` hạ tiếng hit mở đầu xuống 0,30. Hook trên hình giữ nguyên.
+- Caption: câu hook in hoa; hashtag mở đầu `#cauchuyenkinhdoanh #business #strategy`.
 
 ## Góc kể
 Tưởng miếng tem "Intel Inside" là hãng máy tính tự dán → thật ra Intel trả tới một nửa chi phí quảng cáo của hãng máy tính, và chương trình ra đời sau khi Intel thua kiện, không giữ được cái tên "386". Bài học: trong chuỗi giá trị, ai được khách gọi tên, người đó giữ giá.

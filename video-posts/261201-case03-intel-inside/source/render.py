@@ -367,7 +367,7 @@ def s10(d, t, D, fi):
         txt(d, W / 2, 950, "NGƯỜI ĐÓ GIỮ GIÁ", F('black', 92), WHITE, prog(t, 10.2, 10.6))
 
 SCENES = [
- (s1, 6.5, ["*Intel* trả tới *một nửa* tiền quảng cáo cho các hãng máy tính.", "Để làm gì? Chuyện bắt đầu từ năm *1991.*"]),
+ (s1, 6.5, ["Hãng *Intel* trả tới *một nửa* tiền quảng cáo cho các hãng máy tính.", "Để làm gì? Chuyện bắt đầu từ năm *1991.*"]),
  (s2, 7.5, ["Hồi đó, Intel đặt tên chip bằng số: *286, 386, 486.*", "Người mua chỉ hỏi: *máy 386.*", "Họ nhớ con số, *không nhớ chữ Intel.*"]),
  (s3, 10.0, ["Rồi *AMD* cũng bán chip mang tên *386.*", "Intel kiện, và *thua.*", "Năm 1991, tòa án Mỹ cho rằng một con số quá chung chung,", "không thể giữ làm *nhãn hiệu riêng.*"]),
  (s4, 5.5, ["Cái tên người mua biết, giờ *ai cũng dùng được.*", "Intel cần một cái tên không ai lấy được: *chính chữ Intel.*"]),

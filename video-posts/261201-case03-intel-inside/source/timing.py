@@ -34,7 +34,7 @@ for si, (_, D0, cues) in enumerate(r.SCENES):
     nz = np.where(np.abs(x) > 0.01)[0]
     x = x[max(0, nz[0] - int(0.03 * SR)): nz[-1] + int(0.08 * SR)]
     vd = len(x) / SR
-    lead = 0.12 if si == 0 else LEAD
+    lead = 0.40 if si == 0 else LEAD  # hook: let the opening hit pass before the first word
     D = round(lead + vd + TAIL, 3)
     ps = pauses(x)
     w = [r.syl(c) for c in cues]; tot = sum(w); bounds = []; acc = 0

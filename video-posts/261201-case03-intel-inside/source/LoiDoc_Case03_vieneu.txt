@@ -1,7 +1,7 @@
 CASE #03 — INTEL × AMD, 1991 — LỜI ĐỌC CHO VIENEU-TTS
 Số đã viết thành chữ để máy đọc đúng. Mỗi cảnh 1 file 01–10.
 
-01 — Intel trả tới một nửa tiền quảng cáo cho các hãng máy tính. Để làm gì? Chuyện bắt đầu từ năm một nghìn chín trăm chín mươi mốt.
+01 — Hãng Intel trả tới một nửa tiền quảng cáo cho các hãng máy tính. Để làm gì? Chuyện bắt đầu từ năm một nghìn chín trăm chín mươi mốt.
 02 — Hồi đó, Intel đặt tên chip bằng số: hai tám sáu, ba tám sáu, bốn tám sáu. Người mua chỉ hỏi: máy ba tám sáu. Họ nhớ con số, không nhớ chữ Intel.
 03 — Rồi AMD cũng bán chip mang tên ba tám sáu. Intel kiện, và thua. Năm một nghìn chín trăm chín mươi mốt, tòa án Mỹ cho rằng một con số quá chung chung, không thể giữ làm nhãn hiệu riêng.
 04 — Cái tên người mua biết, giờ ai cũng dùng được. Intel cần một cái tên không ai lấy được: chính chữ Intel.
