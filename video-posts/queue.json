@@ -1,4 +1,17 @@
 {
   "_ghi_chu": "publish_at theo ISO có múi giờ (+07:00). targets: facebook, instagram, youtube. TikTok và Substack đi qua Buffer, không khai ở đây. Quy tắc caption: 1 caption dùng chung FB+IG, hook IN HOA, hashtag mở đầu #cauchuyenkinhdoanh #business #strategy, không dòng nguồn.",
-  "items": []
+  "items": [
+    {
+      "id": "case05",
+      "video": "video-posts/261202-case05-temu-de-minimis/261202-case05-temu-de-minimis_MienBac.mp4",
+      "caption_file": "video-posts/261202-case05-temu-de-minimis/caption.txt",
+      "yt_title": "1 điều luật làm sụp đổ cả 1 đế chế TMĐT ở Mỹ như thế nào? #Shorts",
+      "publish_at": "2026-12-03T21:30:00+07:00",
+      "targets": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "scheduled"
+    }
+  ]
 }
