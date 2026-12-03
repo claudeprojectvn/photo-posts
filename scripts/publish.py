@@ -69,7 +69,8 @@ def post_instagram(video_url, caption):
     ig_id, token = need("IG_USER_ID", "IG_TOKEN")
     s, r, _ = http("POST", f"{GRAPH}/{ig_id}/media",
                    {"media_type": "REELS", "video_url": video_url, "caption": caption,
-                    "share_to_feed": "true", "access_token": token}, form=True)
+                    "share_to_feed": "true", "is_ai_generated": "true",
+                    "access_token": token}, form=True)
     if s != 200:
         raise RuntimeError(f"IG container: {s} {r}")
     cid = r["id"]
