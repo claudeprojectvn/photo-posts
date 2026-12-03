@@ -123,6 +123,20 @@ def post_youtube(video_path, title, description, tags):
     return r["id"]
 
 
+def check_secrets():
+    """Dry-run: báo secret nào có/thiếu (không in giá trị) và thử gọi Graph API chỉ-đọc."""
+    for n in ["FB_PAGE_ID", "FB_PAGE_TOKEN", "IG_USER_ID", "IG_TOKEN"]:
+        print(f"secret {n}: {'CÓ' if os.environ.get(n) else 'THIẾU'}")
+    for label, uid, tok in [("facebook", "FB_PAGE_ID", "FB_PAGE_TOKEN"), ("instagram", "IG_USER_ID", "IG_TOKEN")]:
+        if os.environ.get(uid) and os.environ.get(tok):
+            try:
+                s, r, _ = http("GET", f"{GRAPH}/{os.environ[uid]}?fields=id,name,username&access_token={os.environ[tok]}")
+                ok = isinstance(r, dict) and "id" in r
+                print(f"check {label}: {'OK' if ok else 'LỖI'} (HTTP {s}) {'' if ok else str(r)[:200]}")
+            except Exception as e:
+                print(f"check {label}: LỖI {str(e)[:200]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--queue", required=True)
@@ -134,6 +148,8 @@ def main():
     q = json.load(open(a.queue, encoding="utf-8"))
     now = dt.datetime.now(dt.timezone.utc)
     failed = False
+    if a.dry_run:
+        check_secrets()
     for item in q["items"]:
         if item.get("status") != "scheduled":
             continue
