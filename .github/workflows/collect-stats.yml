@@ -19,6 +19,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
         run: python3 scripts/collect_stats.py
       - name: Lưu vào repo
         run: |

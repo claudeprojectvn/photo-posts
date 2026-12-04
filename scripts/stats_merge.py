@@ -75,6 +75,8 @@ def meta_rows(meta):
 
 
 def buffer_rows(buf, cases):
+    lp = os.path.join(ROOT, "video-posts", "stats", "links.json")
+    links = json.load(open(lp, encoding="utf-8")) if os.path.exists(lp) else {}
     nodes = buf.get("edges", buf) if isinstance(buf, dict) else buf
     nodes = [n.get("node", n) for n in nodes]
     rows = []
@@ -84,7 +86,8 @@ def buffer_rows(buf, cases):
             continue
         m = {x["type"]: x.get("value") for x in n.get("metrics") or []}
         rows.append({"platform": plat, "case": match_case(n.get("text"), cases), "post_id": n["id"],
-                     "published_at": iso_vn(n.get("sentAt") or n.get("dueAt")), "url": BUFFER_CHANNELS[plat],
+                     "published_at": iso_vn(n.get("sentAt") or n.get("dueAt")),
+                     "url": n.get("externalLink") or links.get(n["id"]) or BUFFER_CHANNELS[plat],
                      "views": num(m.get("views")), "reach": num(m.get("reach")),
                      "likes": num(m.get("reactions")), "comments": num(m.get("comments")),
                      "shares": num(m.get("shares")), "saves": None,

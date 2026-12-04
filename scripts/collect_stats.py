@@ -60,10 +60,22 @@ def flat_insights(resp):
     return out
 
 
+def page_token(pid):
+    """Ưu tiên token user dài hạn có quyền insights (META_USER_TOKEN) → đổi ra page token; không có thì dùng FB_PAGE_TOKEN."""
+    ut = os.environ.get("META_USER_TOKEN")
+    if ut:
+        r = get(pid, ut, fields="access_token")
+        if isinstance(r, dict) and r.get("access_token"):
+            return r["access_token"], "META_USER_TOKEN"
+    return os.environ.get("FB_PAGE_TOKEN"), "FB_PAGE_TOKEN"
+
+
 def facebook(cases):
-    pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
+    pid = os.environ.get("FB_PAGE_ID")
+    tok, src = page_token(pid) if pid else (None, None)
     if not (pid and tok):
         return {"error": "thiếu secret FB"}
+    print("FB token:", src)
     res = {"page": get(pid, tok, fields="id,name,followers_count,fan_count"), "posts": []}
     reels = get(f"{pid}/video_reels", tok, fields="id,description,created_time,length,permalink_url,post_id", limit=50)
     if "_error" in reels:
@@ -86,7 +98,8 @@ def facebook(cases):
 
 
 def instagram(cases):
-    uid, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_TOKEN")
+    uid, tok = os.environ.get("IG_USER_ID"), os.environ.get("META_USER_TOKEN") or os.environ.get("IG_TOKEN")
+    print("IG token:", "META_USER_TOKEN" if os.environ.get("META_USER_TOKEN") else "IG_TOKEN")
     if not (uid and tok):
         return {"error": "thiếu secret IG"}
     res = {"account": get(uid, tok, fields="id,username,followers_count,media_count"), "posts": []}
