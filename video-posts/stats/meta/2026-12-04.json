@@ -1,0 +1,119 @@
+{
+ "collected_at": "2026-12-04T07:53:32+07:00",
+ "facebook": {
+  "page": {
+   "id": "1466004106599378",
+   "name": "Câu chuyện Kinh doanh",
+   "followers_count": 1,
+   "fan_count": 1
+  },
+  "posts": [
+   {
+    "id": "1715511023591041",
+    "created_time": "2026-12-02T14:30:14+0000",
+    "caption": "BYD TỪ XƯỞNG PIN 20 NGƯỜI ĐÃ VƯỢT TESLA THẾ NÀO?\n\nNăm 2011, được hỏi về BYD, Elon Musk bật cười: \"Anh đã thấy xe của họ chưa?\". Năm 2025, BYD bán 2,26 triệu xe ",
+    "url": "https://www.facebook.com/reel/1715511023591041/",
+    "length_s": 94.1,
+    "case": "case04",
+    "insights": {},
+    "insights_error": "403 OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "2362890087777899",
+    "created_time": "2026-12-02T04:30:27+0000",
+    "caption": "INTEL TRẢ TỚI 1 NỬA TIỀN QUẢNG CÁO CHO CÁC HÃNG MÁY TÍNH ĐỂ LÀM GÌ?\n\nĐầu những năm 1990, chip Intel mang tên số: 286, 386, 486. Người mua nhớ con số chứ không n",
+    "url": "https://www.facebook.com/reel/2362890087777899/",
+    "length_s": 94.3,
+    "case": "case03",
+    "insights": {},
+    "insights_error": "403 OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "29951673807790099",
+    "created_time": "2026-12-01T14:00:13+0000",
+    "caption": "STARBUCKS BÁN CAFE, HAY ĐANG LÀM NGÂN HÀNG? \n\nKhách nạp tiền vào thẻ và app trước khi mua. Starbucks giữ số tiền đó: không trả lãi, không bảo hiểm tiền gửi, khô",
+    "url": "https://www.facebook.com/reel/29951673807790099/",
+    "length_s": 86.1,
+    "case": "case02",
+    "insights": {},
+    "insights_error": "403 OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "1132707786047280",
+    "created_time": "2026-11-30T13:15:04+0000",
+    "caption": "MICROSOFT BỎ 150 TRIỆU ĐÔ CỨU APPLE NHƯ THẾ NÀO?\n\nNăm 1997, 150 triệu chưa bằng 1/6 số tiền mặt Apple đang có. Thứ quyết định nằm ở những điều khoản ít ai đọc: ",
+    "url": "https://www.facebook.com/reel/1132707786047280/",
+    "length_s": 89.066,
+    "case": "case01",
+    "insights": {},
+    "insights_error": "403 OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
+    "likes": 4,
+    "comments": 0
+   }
+  ]
+ },
+ "instagram": {
+  "account": {
+   "id": "17841471205876584",
+   "followers_count": 4,
+   "media_count": 4,
+   "username": "cauchuyenkinhdoanh"
+  },
+  "posts": [
+   {
+    "id": "18139364284767248",
+    "created_time": "2026-12-02T14:31:25+0000",
+    "type": "REELS",
+    "caption": "BYD TỪ XƯỞNG PIN 20 NGƯỜI ĐÃ VƯỢT TESLA THẾ NÀO?\n\nNăm 2011, được hỏi về BYD, Elon Musk bật cười: \"Anh đã thấy xe của họ chưa?\". Năm 2025, BYD bán 2,26 triệu xe ",
+    "url": "https://www.instagram.com/reel/DgcxeSjjv3Z/",
+    "case": "case04",
+    "likes": 0,
+    "comments": 0,
+    "insights": {},
+    "insights_error": "400 OAuthException 10: (#10) Application does not have permission for this action"
+   },
+   {
+    "id": "18045082748835358",
+    "created_time": "2026-12-02T04:31:10+0000",
+    "type": "REELS",
+    "caption": "INTEL TRẢ TỚI 1 NỬA TIỀN QUẢNG CÁO CHO CÁC HÃNG MÁY TÍNH ĐỂ LÀM GÌ?\n\nĐầu những năm 1990, chip Intel mang tên số: 286, 386, 486. Người mua nhớ con số chứ không n",
+    "url": "https://www.instagram.com/reel/Dgbs1GIidP4/",
+    "case": "case03",
+    "likes": 0,
+    "comments": 0,
+    "insights": {},
+    "insights_error": "400 OAuthException 10: (#10) Application does not have permission for this action"
+   },
+   {
+    "id": "17938118313142032",
+    "created_time": "2026-12-01T14:01:22+0000",
+    "type": "REELS",
+    "caption": "STARBUCKS BÁN CAFE, HAY ĐANG LÀM NGÂN HÀNG? \n\nKhách nạp tiền vào thẻ và app trước khi mua. Starbucks giữ số tiền đó: không trả lãi, không bảo hiểm tiền gửi, khô",
+    "url": "https://www.instagram.com/reel/DgaJQEYmSw1/",
+    "case": "case02",
+    "likes": 5,
+    "comments": 0,
+    "insights": {},
+    "insights_error": "400 OAuthException 10: (#10) Application does not have permission for this action"
+   },
+   {
+    "id": "18156067792551726",
+    "created_time": "2026-11-30T13:01:39+0000",
+    "type": "REELS",
+    "caption": "Microsoft từng bỏ 150 triệu đô \"cứu\" Apple. Nhưng thứ thật sự cứu Apple lại không phải tiền.\n\nNăm 1997, 150 triệu chưa bằng 1/6 số tiền mặt Apple đang có. Thứ q",
+    "url": "https://www.instagram.com/reel/DgXdqKLmF7z/",
+    "case": "case01",
+    "likes": 3,
+    "comments": 0,
+    "insights": {},
+    "insights_error": "400 OAuthException 10: (#10) Application does not have permission for this action"
+   }
+  ]
+ }
+}
