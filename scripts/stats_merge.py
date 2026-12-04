@@ -76,6 +76,30 @@ def meta_rows(meta):
     return rows
 
 
+def buffer_schedule(buf, cases):
+    nodes = buf.get("edges", buf) if isinstance(buf, dict) else buf
+    out = []
+    for n in [x.get("node", x) for x in nodes]:
+        if n.get("status") == "scheduled" and n.get("channelService") in BUFFER_CHANNELS:
+            out.append({"case": match_case(n.get("text"), cases), "platform": n["channelService"],
+                        "due": iso_vn(n.get("dueAt")), "via": "Buffer"})
+    return out
+
+
+def queue_schedule(cases):
+    out = []
+    q = json.load(open(os.path.join(ROOT, "video-posts", "queue.json"), encoding="utf-8"))
+    for it in q.get("items", []):
+        if it.get("status") != "scheduled":
+            continue
+        m = re.match(r"case(\d+)", it["id"])
+        for p in it.get("targets", []):
+            if p not in (it.get("results") or {}):
+                out.append({"case": f"case{int(m.group(1)):02d}" if m else None, "platform": p,
+                            "due": iso_vn(it["publish_at"]), "via": "API (GitHub)"})
+    return out
+
+
 def buffer_rows(buf, cases):
     lp = os.path.join(ROOT, "video-posts", "stats", "links.json")
     links = json.load(open(lp, encoding="utf-8")) if os.path.exists(lp) else {}
@@ -143,6 +167,7 @@ def main():
         "cases": list(titles.values()),
         "posts": rows,
         "alerts": queue_alerts(now),
+        "schedule": sorted(queue_schedule(cases) + buffer_schedule(buf, cases), key=lambda r: r["due"] or ""),
     }
     d = os.path.join(ROOT, "video-posts", "stats", "daily")
     os.makedirs(d, exist_ok=True)

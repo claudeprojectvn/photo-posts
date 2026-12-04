@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T08:54+07:00",
+ "collected_at": "2026-12-04T10:16+07:00",
  "meta_collected_at": "2026-12-04T08:53:40+07:00",
  "channels": {
   "facebook": {
@@ -55,6 +55,13 @@
    "made": "2026-12-02",
    "companies": "Temu",
    "hook": "1 ĐIỀU LUẬT LÀM SỤP ĐỔ CẢ 1 ĐẾ CHẾ TMĐT Ở MỸ NHƯ THẾ NÀO?"
+  },
+  {
+   "case": "case06",
+   "label": "CASE #06",
+   "made": "2026-12-04",
+   "companies": "Apple",
+   "hook": "BẢNG GIÁ IPHONE CÓ MỘT CÁI BẪY. BẠN ĐÃ TỪNG DẪM CHƯA?"
   }
  ],
  "posts": [
@@ -249,5 +256,85 @@
    "metrics_note": null
   }
  ],
- "alerts": []
+ "alerts": [],
+ "schedule": [
+  {
+   "case": "case05",
+   "platform": "facebook",
+   "due": "2026-12-04T11:30+07:00",
+   "via": "API (GitHub)"
+  },
+  {
+   "case": "case05",
+   "platform": "instagram",
+   "due": "2026-12-04T11:30+07:00",
+   "via": "API (GitHub)"
+  },
+  {
+   "case": "case02",
+   "platform": "youtube",
+   "due": "2026-12-04T11:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case02",
+   "platform": "tiktok",
+   "due": "2026-12-04T11:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case03",
+   "platform": "tiktok",
+   "due": "2026-12-04T21:00+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case03",
+   "platform": "youtube",
+   "due": "2026-12-04T21:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case04",
+   "platform": "youtube",
+   "due": "2026-12-05T11:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case04",
+   "platform": "tiktok",
+   "due": "2026-12-05T11:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case05",
+   "platform": "youtube",
+   "due": "2026-12-05T21:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case06",
+   "platform": "facebook",
+   "due": "2026-12-06T21:30+07:00",
+   "via": "API (GitHub)"
+  },
+  {
+   "case": "case06",
+   "platform": "instagram",
+   "due": "2026-12-06T21:30+07:00",
+   "via": "API (GitHub)"
+  },
+  {
+   "case": "case06",
+   "platform": "tiktok",
+   "due": "2026-12-06T21:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case06",
+   "platform": "youtube",
+   "due": "2026-12-06T21:30+07:00",
+   "via": "Buffer"
+  }
+ ]
 }
