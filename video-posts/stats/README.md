@@ -11,4 +11,4 @@ Luồng cập nhật mỗi sáng (scheduled task của Claude, ~07:10 GMT+7):
 
 Tập được gắn vào bài bằng tên công ty ở cột "Công ty" trong `video-posts/INDEX.md` → tập mới tự có mặt, không cần sửa code.
 
-Hạn chế hiện tại: token Meta thiếu `read_insights` (FB) và `instagram_manage_insights` (IG) nên chưa có lượt xem/reach/thời gian xem FB/IG; Buffer không trả follower YouTube/TikTok.
+Token: secret `META_USER_TOKEN` (token user dài hạn của app CCKD Publisher, có `read_insights` + `instagram_manage_insights`, tạo 04/12/2026); script đổi ra page token khi chạy. Không có secret này thì quay về FB_PAGE_TOKEN/IG_TOKEN (không có lượt xem). Lượt xem FB = fb_reels_total_plays (gồm xem lại). Buffer không trả follower YouTube/TikTok.
