@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T13:56+07:00",
+ "collected_at": "2026-12-04T14:44+07:00",
  "meta_collected_at": "2026-12-04T13:56:16+07:00",
  "channels": {
   "facebook": {
@@ -353,31 +353,31 @@
    "via": "Buffer"
   },
   {
-   "case": "case05",
-   "platform": "youtube",
-   "due": "2026-12-05T21:30+07:00",
-   "via": "Buffer"
-  },
-  {
    "case": "case06",
    "platform": "facebook",
-   "due": "2026-12-06T21:30+07:00",
+   "due": "2026-12-05T21:30+07:00",
    "via": "API (GitHub)"
   },
   {
    "case": "case06",
    "platform": "instagram",
-   "due": "2026-12-06T21:30+07:00",
+   "due": "2026-12-05T21:30+07:00",
    "via": "API (GitHub)"
   },
   {
    "case": "case06",
    "platform": "tiktok",
-   "due": "2026-12-06T21:30+07:00",
+   "due": "2026-12-05T21:30+07:00",
    "via": "Buffer"
   },
   {
    "case": "case06",
+   "platform": "youtube",
+   "due": "2026-12-05T21:30+07:00",
+   "via": "Buffer"
+  },
+  {
+   "case": "case05",
    "platform": "youtube",
    "due": "2026-12-06T21:30+07:00",
    "via": "Buffer"
