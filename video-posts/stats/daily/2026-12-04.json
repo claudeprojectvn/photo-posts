@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T07:55+07:00",
- "meta_collected_at": "2026-12-04T07:53:32+07:00",
+ "collected_at": "2026-12-04T08:44+07:00",
+ "meta_collected_at": "2026-12-04T08:44:18+07:00",
  "channels": {
   "facebook": {
    "followers": 1,
@@ -95,7 +95,7 @@
    "case": "case01",
    "post_id": "6b0fd825137ce17cbbc2797f",
    "published_at": "2026-12-02T20:32+07:00",
-   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn",
+   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn/video/7714698716367703317",
    "views": 1,
    "reach": 0,
    "likes": 0,
@@ -112,7 +112,7 @@
    "case": "case01",
    "post_id": "6b10ce091be418ef0279a164",
    "published_at": "2026-12-03T21:30+07:00",
-   "url": "https://www.youtube.com/@cauchuyenkinhdoanhvn/shorts",
+   "url": "https://www.youtube.com/shorts/sQxAT7eoqcQ",
    "views": 0,
    "reach": null,
    "likes": 0,
@@ -225,7 +225,7 @@
    "case": "case05",
    "post_id": "6b10c137f2ff418fa8990391",
    "published_at": "2026-12-03T21:33+07:00",
-   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn",
+   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn/video/7715085135451933953",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -238,7 +238,5 @@
    "metrics_note": null
   }
  ],
- "alerts": [
-  "CASE #05: hẹn facebook, instagram lúc 21:30 03/12 nhưng hàng đợi GitHub chưa đăng"
- ]
+ "alerts": []
 }
