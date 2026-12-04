@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-04",
+ "collected_at": "2026-12-04T07:55+07:00",
+ "meta_collected_at": "2026-12-04T07:53:32+07:00",
+ "channels": {
+  "facebook": {
+   "followers": 1,
+   "url": "https://www.facebook.com/profile.php?id=61597324310068"
+  },
+  "instagram": {
+   "followers": 4,
+   "url": "https://www.instagram.com/cauchuyenkinhdoanh/"
+  },
+  "youtube": {
+   "followers": null,
+   "url": "https://www.youtube.com/@cauchuyenkinhdoanhvn/shorts"
+  },
+  "tiktok": {
+   "followers": null,
+   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn"
+  }
+ },
+ "cases": [
+  {
+   "case": "case01",
+   "label": "CASE #01",
+   "made": "2026-11-30",
+   "companies": "Microsoft, Apple",
+   "hook": "MICROSOFT BỎ 150 TRIỆU ĐÔ CỨU APPLE NHƯ THẾ NÀO?"
+  },
+  {
+   "case": "case02",
+   "label": "CASE #02",
+   "made": "2026-11-30",
+   "companies": "Starbucks",
+   "hook": "Starbucks bán cà phê, hay đang làm ngân hàng?"
+  },
+  {
+   "case": "case03",
+   "label": "CASE #03",
+   "made": "2026-12-01",
+   "companies": "Intel, AMD",
+   "hook": "INTEL TRẢ TỚI 1 NỬA TIỀN QUẢNG CÁO CHO CÁC HÃNG MÁY TÍNH ĐỂ LÀM GÌ?"
+  },
+  {
+   "case": "case04",
+   "label": "CASE #04",
+   "made": "2026-12-02",
+   "companies": "BYD, Tesla",
+   "hook": "BYD TỪ XƯỞNG PIN 20 NGƯỜI ĐÃ VƯỢT TESLA THẾ NÀO?"
+  },
+  {
+   "case": "case05",
+   "label": "CASE #05",
+   "made": "2026-12-02",
+   "companies": "Temu",
+   "hook": "1 ĐIỀU LUẬT LÀM SỤP ĐỔ CẢ 1 ĐẾ CHẾ TMĐT Ở MỸ NHƯ THẾ NÀO?"
+  }
+ ],
+ "posts": [
+  {
+   "platform": "facebook",
+   "case": "case01",
+   "post_id": "1132707786047280",
+   "published_at": "2026-11-30T20:15+07:00",
+   "url": "https://www.facebook.com/reel/1132707786047280/",
+   "views": null,
+   "reach": null,
+   "likes": 4,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền read_insights"
+  },
+  {
+   "platform": "instagram",
+   "case": "case01",
+   "post_id": "18156067792551726",
+   "published_at": "2026-11-30T20:01+07:00",
+   "url": "https://www.instagram.com/reel/DgXdqKLmF7z/",
+   "views": null,
+   "reach": null,
+   "likes": 3,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền instagram_manage_insights"
+  },
+  {
+   "platform": "tiktok",
+   "case": "case01",
+   "post_id": "6b0fd825137ce17cbbc2797f",
+   "published_at": "2026-12-02T20:32+07:00",
+   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn",
+   "views": 1,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "avg_watch_s": 12.03,
+   "watch_min": 0.6,
+   "metrics_at": "2026-12-03T13:33+07:00",
+   "metrics_note": null
+  },
+  {
+   "platform": "youtube",
+   "case": "case01",
+   "post_id": "6b10ce091be418ef0279a164",
+   "published_at": "2026-12-03T21:30+07:00",
+   "url": "https://www.youtube.com/@cauchuyenkinhdoanhvn/shorts",
+   "views": 0,
+   "reach": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_at": "2026-12-03T21:32+07:00",
+   "metrics_note": null
+  },
+  {
+   "platform": "facebook",
+   "case": "case02",
+   "post_id": "29951673807790099",
+   "published_at": "2026-12-01T21:00+07:00",
+   "url": "https://www.facebook.com/reel/29951673807790099/",
+   "views": null,
+   "reach": null,
+   "likes": 1,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền read_insights"
+  },
+  {
+   "platform": "instagram",
+   "case": "case02",
+   "post_id": "17938118313142032",
+   "published_at": "2026-12-01T21:01+07:00",
+   "url": "https://www.instagram.com/reel/DgaJQEYmSw1/",
+   "views": null,
+   "reach": null,
+   "likes": 5,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền instagram_manage_insights"
+  },
+  {
+   "platform": "facebook",
+   "case": "case03",
+   "post_id": "2362890087777899",
+   "published_at": "2026-12-02T11:30+07:00",
+   "url": "https://www.facebook.com/reel/2362890087777899/",
+   "views": null,
+   "reach": null,
+   "likes": 1,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền read_insights"
+  },
+  {
+   "platform": "instagram",
+   "case": "case03",
+   "post_id": "18045082748835358",
+   "published_at": "2026-12-02T11:31+07:00",
+   "url": "https://www.instagram.com/reel/Dgbs1GIidP4/",
+   "views": null,
+   "reach": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền instagram_manage_insights"
+  },
+  {
+   "platform": "facebook",
+   "case": "case04",
+   "post_id": "1715511023591041",
+   "published_at": "2026-12-02T21:30+07:00",
+   "url": "https://www.facebook.com/reel/1715511023591041/",
+   "views": null,
+   "reach": null,
+   "likes": 2,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền read_insights"
+  },
+  {
+   "platform": "instagram",
+   "case": "case04",
+   "post_id": "18139364284767248",
+   "published_at": "2026-12-02T21:31+07:00",
+   "url": "https://www.instagram.com/reel/DgcxeSjjv3Z/",
+   "views": null,
+   "reach": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "watch_min": null,
+   "metrics_note": "thiếu quyền instagram_manage_insights"
+  },
+  {
+   "platform": "tiktok",
+   "case": "case05",
+   "post_id": "6b10c137f2ff418fa8990391",
+   "published_at": "2026-12-03T21:33+07:00",
+   "url": "https://www.tiktok.com/@cauchuyenkinhdoanhvn",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "avg_watch_s": 0,
+   "watch_min": 0,
+   "metrics_at": "2026-12-03T08:09+07:00",
+   "metrics_note": null
+  }
+ ],
+ "alerts": [
+  "CASE #05: hẹn facebook, instagram lúc 21:30 03/12 nhưng hàng đợi GitHub chưa đăng"
+ ]
+}
