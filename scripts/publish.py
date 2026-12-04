@@ -44,7 +44,27 @@ def need(*names):
 
 
 # ---------- Facebook Reels (Page) ----------
-def post_facebook(video_url, caption):
+def fb_set_thumbnail(vid, token, cover_path):
+    """Đặt ảnh bìa riêng cho reel FB (POST /{video_id}/thumbnails, is_preferred). Lỗi không làm hỏng lượt đăng."""
+    import uuid
+    b = uuid.uuid4().hex
+    img = open(cover_path, "rb").read()
+    parts = [
+        f"--{b}\r\nContent-Disposition: form-data; name=\"access_token\"\r\n\r\n{token}\r\n".encode(),
+        f"--{b}\r\nContent-Disposition: form-data; name=\"is_preferred\"\r\n\r\ntrue\r\n".encode(),
+        f"--{b}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"cover.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".encode(),
+        img, f"\r\n--{b}--\r\n".encode()]
+    for _ in range(6):  # video có thể chưa xử lý xong
+        s, r, _ = http("POST", f"{GRAPH}/{vid}/thumbnails", b"".join(parts),
+                       headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+        if s == 200:
+            return True
+        time.sleep(20)
+    print(f"  cảnh báo: FB thumbnail chưa đặt được: {s} {r}", file=sys.stderr)
+    return False
+
+
+def post_facebook(video_url, caption, cover_path=None):
     page_id, token = need("FB_PAGE_ID", "FB_PAGE_TOKEN")
     s, r, _ = http("POST", f"{GRAPH}/{page_id}/video_reels",
                    {"upload_phase": "start", "access_token": token}, form=True)
@@ -61,16 +81,20 @@ def post_facebook(video_url, caption):
                     "description": caption, "access_token": token}, form=True)
     if s != 200:
         raise RuntimeError(f"FB finish: {s} {r}")
+    if cover_path:
+        ok = fb_set_thumbnail(vid, token, cover_path)
+        print(f"  facebook cover: {'OK' if ok else 'không đặt được (giữ ảnh FB tự chọn)'}")
     return vid
 
 
 # ---------- Instagram Reels ----------
-def post_instagram(video_url, caption):
+def post_instagram(video_url, caption, cover_url=None):
     ig_id, token = need("IG_USER_ID", "IG_TOKEN")
-    s, r, _ = http("POST", f"{GRAPH}/{ig_id}/media",
-                   {"media_type": "REELS", "video_url": video_url, "caption": caption,
-                    "share_to_feed": "true", "is_ai_generated": "true",
-                    "access_token": token}, form=True)
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
+              "share_to_feed": "true", "is_ai_generated": "true", "access_token": token}
+    if cover_url:
+        params["cover_url"] = cover_url  # ảnh bìa riêng (JPEG); IG bỏ qua thumb_offset khi có cover_url
+    s, r, _ = http("POST", f"{GRAPH}/{ig_id}/media", params, form=True)
     if s != 200:
         raise RuntimeError(f"IG container: {s} {r}")
     cid = r["id"]
@@ -160,9 +184,14 @@ def main():
         vpath = os.path.join(root, item["video"])
         caption = open(os.path.join(root, item["caption_file"]), encoding="utf-8").read().strip()
         url = RAW.format(repo=repo, branch=branch, path=urllib.parse.quote(item["video"]))
+        cover = item.get("cover")
+        cover_path = os.path.join(root, cover) if cover else None
+        cover_url = RAW.format(repo=repo, branch=branch, path=urllib.parse.quote(cover)) if cover else None
+        if cover_path and not os.path.exists(cover_path):
+            print(f"  cảnh báo: không thấy ảnh bìa {cover}", file=sys.stderr); cover_path = cover_url = None
         print(f"== {item['id']} ({item['video']}) due {item['publish_at']}")
         if a.dry_run:
-            print("dry-run:", url, "|", caption[:80])
+            print("dry-run:", url, "| cover:", cover_url, "|", caption[:80])
             continue
         res = item.setdefault("results", {})
         for plat in item.get("targets", ["facebook", "instagram"]):
@@ -170,9 +199,9 @@ def main():
                 continue
             try:
                 if plat == "facebook":
-                    res[plat] = post_facebook(url, caption)
+                    res[plat] = post_facebook(url, caption, cover_path)
                 elif plat == "instagram":
-                    res[plat] = post_instagram(url, caption)
+                    res[plat] = post_instagram(url, caption, cover_url)
                 elif plat == "youtube":
                     tags = [w.lstrip("#") for w in caption.split() if w.startswith("#")][:15]
                     res[plat] = post_youtube(vpath, item["yt_title"], caption, tags)

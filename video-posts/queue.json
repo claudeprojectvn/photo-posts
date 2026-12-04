@@ -19,7 +19,7 @@
     },
     {
       "id": "case06",
-      "video": "video-posts/261204-case06-iphone-price-trap/261204-case06-iphone-price-trap_MienBac.mp4",
+      "video": "video-posts/261204-case06-iphone-price-trap/261204-case06-iphone-price-trap_MienBac_v2.mp4",
       "caption_file": "video-posts/261204-case06-iphone-price-trap/caption.txt",
       "yt_title": "BẢNG GIÁ IPHONE CÓ MỘT CÁI BẪY. BẠN ĐÃ TỪNG DẪM CHƯA? #Shorts",
       "publish_at": "2026-12-06T21:30:00+07:00",
@@ -27,7 +27,8 @@
         "facebook",
         "instagram"
       ],
-      "status": "scheduled"
+      "status": "scheduled",
+      "cover": "video-posts/261204-case06-iphone-price-trap/cover.jpg"
     }
   ]
 }

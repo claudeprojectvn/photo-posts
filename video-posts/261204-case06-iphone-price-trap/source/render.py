@@ -151,21 +151,23 @@ def phone(d, cx, cy, w, h, col, a=1.):
     d.rounded_rectangle((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), int(w * 0.16), outline=mix(BG, col, k), width=8)
     d.rounded_rectangle((cx - w * 0.16, cy - h / 2 + 14, cx + w * 0.16, cy - h / 2 + 34), 10, fill=mix(BG, col, k))
 
-# 1 — Hook: frame 0 shows the full hook + the table (cover)
+# 1 — Hook = THUMBNAIL. Frame 0 is the cover: one red focal (CÁI BẪY), everything inside the centre 1:1 crop.
 def s1(d, t, D, fi):
-    txt(d, W / 2, 420, "BẢNG GIÁ IPHONE", F('black', 112), WHITE, rise=0)
-    f = F('black', 92); s = "CÓ MỘT "; w1 = d.textlength(s, font=f); w2 = d.textlength("CÁI BẪY", font=f)
-    x = (W - w1 - w2 - 56) / 2
-    d.text((x, 545), s, font=f, fill=WHITE, anchor='lm')
-    d.rectangle((x + w1, 545 - 62, x + w1 + w2 + 56, 545 + 62), fill=RED)
-    d.text((x + w1 + 28, 545), "CÁI BẪY", font=f, fill=WHITE, anchor='lm')
-    txt(d, W / 2, 668, "BẠN ĐÃ TỪNG DẪM CHƯA?", F('black', 64), LG, rise=0)
-    blink = (math.sin(t * 2 * math.pi * 1.4) + 1) / 2 if t > 0.6 else 1.0
+    f1 = fit(d, "BẢNG GIÁ IPHONE", 'black', 124, 940)
+    d.text((W / 2, 560), "BẢNG GIÁ IPHONE", font=f1, fill=WHITE, anchor='mm')
+    f = F('black', 132); s = "CÓ 1 "; w1 = d.textlength(s, font=f); w2 = d.textlength("CÁI BẪY", font=f)
+    while w1 + w2 + 60 > 980:
+        f = F('black', f.size - 4); w1 = d.textlength(s, font=f); w2 = d.textlength("CÁI BẪY", font=f)
+    x = (W - w1 - w2 - 60) / 2; y = 728; hh = f.size * 0.74
+    d.text((x, y), s, font=f, fill=WHITE, anchor='lm')
+    d.rectangle((x + w1, y - hh - 14, x + w1 + w2 + 60, y + hh), fill=RED)
+    d.text((x + w1 + 30, y), "CÁI BẪY", font=f, fill=WHITE, anchor='lm')
+    d.text((W / 2, 880), "BẠN ĐÃ TỪNG DẪM CHƯA?", font=F('black', 58), fill=LG, anchor='mm')
+    blink = (math.sin((t - 1.2) * 2 * math.pi * 1.4) + 1) / 2 if t > 1.2 else 0.0
     for i, cap in enumerate(LADDER):
-        st = 'norm'
-        if cap == "512GB": st = 'hot' if blink > 0.5 else 'norm'
-        price_row(d, 740 + i * 120, cap, PM[cap], st, h=104)
-    txt(d, W / 2, 1238, "iPhone 18 Pro Max · giá niêm yết Apple Việt Nam", F('med', 26), MG, rise=0)
+        st = 'hot' if (cap == "512GB" and blink > 0.5) else 'norm'
+        price_row(d, 960 + i * 108, cap, PM[cap], st, h=94)
+    d.text((W / 2, 1420), "iPhone 18 Pro Max · giá niêm yết Apple Việt Nam", font=F('med', 26), fill=MG, anchor='mm')
 
 # 2 — Not the price: the order
 def s2(d, t, D, fi):
@@ -295,7 +297,8 @@ def frame(si, t, fi):
     fn(d, t * D0 / D, D0, fi)
     ct = [tuple(x) for x in TIMING[si]['cues']] if TIMING else cue_times(cues, D)
     for (a, b), c in zip(ct, cues):
-        if a <= t < b: draw_sub(d, c, 1.0 if (si == 0 and a == 0) else prog(t, a, a + 0.12))
+        if si == 0: break
+        if a <= t < b: draw_sub(d, c, prog(t, a, a + 0.12))
     return im
 
 def render_scene(si):
