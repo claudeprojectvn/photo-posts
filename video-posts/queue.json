@@ -11,7 +11,11 @@
         "facebook",
         "instagram"
       ],
-      "status": "scheduled"
+      "status": "posted",
+      "results": {
+        "facebook": "1215831314207699",
+        "instagram": "18080536853781198"
+      }
     },
     {
       "id": "case06",
