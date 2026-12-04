@@ -57,7 +57,9 @@ def meta_rows(meta):
                      "published_at": iso_vn(p.get("created_time")), "url": p.get("url"),
                      "views": num(i.get("fb_reels_total_plays") or i.get("blue_reels_play_count")),
                      "reach": num(i.get("post_impressions_unique")),
-                     "likes": num(p.get("likes")), "comments": num(p.get("comments")), "shares": None, "saves": None,
+                     "likes": num(p.get("likes")), "comments": num(p.get("comments")),
+                     "shares": num((i.get("post_video_social_actions") or {}).get("SHARE", 0)) if i else None, "saves": None,
+                     "ret3": num((i.get("post_video_retention_graph") or {}).get("3")),
                      "avg_watch_s": (i["post_video_avg_time_watched"] / 1000) if num(i.get("post_video_avg_time_watched")) else None,
                      "watch_min": (i["post_video_view_time"] / 60000) if num(i.get("post_video_view_time")) else None,
                      "metrics_note": "thiếu quyền read_insights" if p.get("insights_error") else None})
@@ -67,7 +69,7 @@ def meta_rows(meta):
                      "published_at": iso_vn(p.get("created_time")), "url": p.get("url"),
                      "views": num(i.get("views")), "reach": num(i.get("reach")),
                      "likes": num(p.get("likes")), "comments": num(p.get("comments")),
-                     "shares": num(i.get("shares")), "saves": num(i.get("saved")),
+                     "shares": num(i.get("shares")), "saves": num(i.get("saved")), "ret3": None,
                      "avg_watch_s": (i["ig_reels_avg_watch_time"] / 1000) if num(i.get("ig_reels_avg_watch_time")) else None,
                      "watch_min": (i["ig_reels_video_view_total_time"] / 60000) if num(i.get("ig_reels_video_view_total_time")) else None,
                      "metrics_note": "thiếu quyền instagram_manage_insights" if p.get("insights_error") else None})
@@ -90,7 +92,7 @@ def buffer_rows(buf, cases):
                      "url": n.get("externalLink") or links.get(n["id"]) or BUFFER_CHANNELS[plat],
                      "views": num(m.get("views")), "reach": num(m.get("reach")),
                      "likes": num(m.get("reactions")), "comments": num(m.get("comments")),
-                     "shares": num(m.get("shares")), "saves": None,
+                     "shares": num(m.get("shares")), "saves": None, "ret3": None,
                      "avg_watch_s": num(m.get("averageTimeWatched")), "watch_min": num(m.get("totalTimeWatched")),
                      "metrics_at": iso_vn(n.get("metricsUpdatedAt")), "metrics_note": None})
     return rows

@@ -6,7 +6,7 @@ import glob, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLS = ["kind", "date", "case", "label", "platform", "published_at", "views", "reach", "likes", "comments",
-        "shares", "saves", "avg_watch_s", "watch_min", "followers", "note", "hook", "companies", "url"]
+        "shares", "saves", "avg_watch_s", "watch_min", "ret3", "followers", "note", "hook", "companies", "url"]
 
 
 def row(**kw):
@@ -29,7 +29,7 @@ def main():
                            platform=p["platform"], published_at=p.get("published_at"), views=p.get("views"),
                            reach=p.get("reach"), likes=p.get("likes"), comments=p.get("comments"),
                            shares=p.get("shares"), saves=p.get("saves"), avg_watch_s=p.get("avg_watch_s"),
-                           watch_min=p.get("watch_min"), note=p.get("metrics_note"), url=p.get("url")))
+                           watch_min=p.get("watch_min"), ret3=p.get("ret3"), note=p.get("metrics_note"), url=p.get("url")))
         for a in s.get("alerts", []):
             out.append(row(kind="alert", date=d, note=a))
     dst = os.path.join(ROOT, "video-posts", "stats", "history.json")
