@@ -28,8 +28,12 @@
         "facebook",
         "instagram"
       ],
-      "status": "scheduled",
-      "cover": "video-posts/261204-case06-iphone-price-trap/cover.jpg"
+      "status": "posted",
+      "cover": "video-posts/261204-case06-iphone-price-trap/cover.jpg",
+      "results": {
+        "facebook": "1178779488425788",
+        "instagram": "17935694199162171"
+      }
     }
   ]
 }
