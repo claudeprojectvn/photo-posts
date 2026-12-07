@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T10:54:40+07:00",
+ "collected_at": "2026-12-07T11:13:50+07:00",
  "facebook": {
   "page": {
    "id": "1466004106599378",
@@ -38,7 +38,9 @@
     "length_s": 58.2,
     "case": "case06",
     "insights": {
-     "post_video_likes_by_reaction_type": {},
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 1
+     },
      "post_video_avg_time_watched": 13806,
      "post_video_social_actions": {},
      "post_video_view_time": 165677,
@@ -91,7 +93,7 @@
      "post_video_followers": 0
     },
     "insights_error": null,
-    "likes": 0,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -362,15 +364,15 @@
     "case": "case01",
     "insights": {
      "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 4
+      "REACTION_LIKE": 5
      },
-     "post_video_avg_time_watched": 9573,
+     "post_video_avg_time_watched": 9534,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 2067879,
-     "blue_reels_play_count": 216,
-     "fb_reels_total_plays": 230,
+     "post_video_view_time": 2068878,
+     "blue_reels_play_count": 217,
+     "fb_reels_total_plays": 231,
      "fb_reels_replay_count": 14,
      "post_video_retention_graph": {
       "0": 1,
@@ -418,159 +420,16 @@
      "post_video_followers": 1
     },
     "insights_error": null,
-    "likes": 4,
+    "likes": 5,
     "comments": 0
    }
   ]
  },
  "instagram": {
   "account": {
-   "id": "17841471205876584",
-   "followers_count": 5,
-   "media_count": 6,
-   "username": "cauchuyenkinhdoanh"
+   "_error": "400 GraphMethodException 100: Unsupported get request. Object with ID '17841471205876584' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at "
   },
-  "posts": [
-   {
-    "id": "17935694199162171",
-    "created_time": "2026-12-05T21:43:37+0000",
-    "type": "REELS",
-    "caption": "BẢNG GIÁ IPHONE CÓ MỘT CÁI BẪY. BẠN ĐÃ TỪNG DẪM CHƯA?\n\nBạn định mua iPhone 18 Pro bản 256GB, giá 38.999.000đ. Ngay cạnh là bản Pro Max, màn hình to hơn, chỉ đắt",
-    "url": "https://www.instagram.com/reel/DglRWOyhU1R/",
-    "case": "case06",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 4,
-     "reach": 3,
-     "saved": 0,
-     "shares": 0,
-     "total_interactions": 1,
-     "ig_reels_avg_watch_time": 1851,
-     "ig_reels_video_view_total_time": 5554
-    },
-    "insights_error": null
-   },
-   {
-    "id": "17899130355614868",
-    "created_time": "2026-12-05T14:52:06+0000",
-    "type": "REELS",
-    "caption": "BẢNG GIÁ IPHONE CÓ MỘT CÁI BẪY. BẠN ĐÃ TỪNG DẪM CHƯA?\nBạn định mua iPhone 18 Pro bản 256GB, giá 38.999.000đ. Ngay cạnh là bản Pro Max, màn hình to hơn, chỉ đắt ",
-    "url": "https://www.instagram.com/reel/DgkiRz2Na4H/",
-    "case": "case06",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 3,
-     "reach": 2,
-     "saved": 0,
-     "shares": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 32832,
-     "ig_reels_video_view_total_time": 98498
-    },
-    "insights_error": null
-   },
-   {
-    "id": "18080536853781198",
-    "created_time": "2026-12-04T06:55:04+0000",
-    "type": "REELS",
-    "caption": "1 ĐIỀU LUẬT LÀM SỤP ĐỔ CẢ 1 ĐẾ CHẾ TMĐT Ở MỸ NHƯ THẾ NÀO?\n\nNhiều năm, hàng dưới 800 đô gửi vào Mỹ được miễn thuế, và Temu dựa vào đó để gửi thẳng từng gói từ Tr",
-    "url": "https://www.instagram.com/reel/DghG39LCo4R/",
-    "case": "case05",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 9,
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2682,
-     "ig_reels_video_view_total_time": 18778
-    },
-    "insights_error": null
-   },
-   {
-    "id": "18139364284767248",
-    "created_time": "2026-12-02T14:31:25+0000",
-    "type": "REELS",
-    "caption": "BYD TỪ XƯỞNG PIN 20 NGƯỜI ĐÃ VƯỢT TESLA THẾ NÀO?\n\nNăm 2011, được hỏi về BYD, Elon Musk bật cười: \"Anh đã thấy xe của họ chưa?\". Năm 2025, BYD bán 2,26 triệu xe ",
-    "url": "https://www.instagram.com/reel/DgcxeSjjv3Z/",
-    "case": "case04",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 23,
-     "reach": 10,
-     "saved": 0,
-     "shares": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 10128,
-     "ig_reels_video_view_total_time": 222833
-    },
-    "insights_error": null
-   },
-   {
-    "id": "18045082748835358",
-    "created_time": "2026-12-02T04:31:10+0000",
-    "type": "REELS",
-    "caption": "INTEL TRẢ TỚI 1 NỬA TIỀN QUẢNG CÁO CHO CÁC HÃNG MÁY TÍNH ĐỂ LÀM GÌ?\n\nĐầu những năm 1990, chip Intel mang tên số: 286, 386, 486. Người mua nhớ con số chứ không n",
-    "url": "https://www.instagram.com/reel/Dgbs1GIidP4/",
-    "case": "case03",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 23,
-     "reach": 15,
-     "saved": 0,
-     "shares": 1,
-     "total_interactions": 2,
-     "ig_reels_avg_watch_time": 6341,
-     "ig_reels_video_view_total_time": 164874
-    },
-    "insights_error": null
-   },
-   {
-    "id": "17938118313142032",
-    "created_time": "2026-12-01T14:01:22+0000",
-    "type": "REELS",
-    "caption": "STARBUCKS BÁN CAFE, HAY ĐANG LÀM NGÂN HÀNG? \n\nKhách nạp tiền vào thẻ và app trước khi mua. Starbucks giữ số tiền đó: không trả lãi, không bảo hiểm tiền gửi, khô",
-    "url": "https://www.instagram.com/reel/DgaJQEYmSw1/",
-    "case": "case02",
-    "likes": 5,
-    "comments": 0,
-    "insights": {
-     "views": 201,
-     "reach": 160,
-     "saved": 0,
-     "shares": 5,
-     "total_interactions": 11,
-     "ig_reels_avg_watch_time": 11327,
-     "ig_reels_video_view_total_time": 2106907
-    },
-    "insights_error": null
-   },
-   {
-    "id": "18156067792551726",
-    "created_time": "2026-11-30T13:01:39+0000",
-    "type": "REELS",
-    "caption": "Microsoft từng bỏ 150 triệu đô \"cứu\" Apple. Nhưng thứ thật sự cứu Apple lại không phải tiền.\n\nNăm 1997, 150 triệu chưa bằng 1/6 số tiền mặt Apple đang có. Thứ q",
-    "url": "https://www.instagram.com/reel/DgXdqKLmF7z/",
-    "case": "case01",
-    "likes": 3,
-    "comments": 0,
-    "insights": {
-     "views": 32,
-     "reach": 19,
-     "saved": 0,
-     "shares": 0,
-     "total_interactions": 4,
-     "ig_reels_avg_watch_time": 14266,
-     "ig_reels_video_view_total_time": 399457
-    },
-    "insights_error": null
-   }
-  ]
+  "posts": [],
+  "error": "400 GraphMethodException 100: Unsupported get request. Object with ID '17841471205876584' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at "
  }
 }
