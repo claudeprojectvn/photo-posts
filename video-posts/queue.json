@@ -34,6 +34,18 @@
         "facebook": "1178779488425788",
         "instagram": "17935694199162171"
       }
+    },
+    {
+      "id": "case07",
+      "video": "video-posts/261208-case07-google-garmin/261208-case07-google-garmin_MienBac.mp4",
+      "caption_file": "video-posts/261208-case07-google-garmin/caption.txt",
+      "yt_title": "GOOGLE CHO CHỈ ĐƯỜNG MIỄN PHÍ, SAO GARMIN LẠI THU GẤP ĐÔI? #Shorts",
+      "publish_at": "2026-12-08T21:30:00+07:00",
+      "targets": [
+        "facebook"
+      ],
+      "status": "scheduled",
+      "cover": "video-posts/261208-case07-google-garmin/cover.jpg"
     }
   ]
 }
