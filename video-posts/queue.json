@@ -44,8 +44,11 @@
       "targets": [
         "facebook"
       ],
-      "status": "scheduled",
-      "cover": "video-posts/261208-case07-google-garmin/cover.jpg"
+      "status": "posted",
+      "cover": "video-posts/261208-case07-google-garmin/cover.jpg",
+      "results": {
+        "facebook": "1664072311226566"
+      }
     }
   ]
 }
