@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-08T15:10:00+07:00",
+ "collected_at": "2026-12-08T21:39:33+07:00",
  "facebook": {
   "page": {
    "id": "1466004106599378",
@@ -8,6 +8,28 @@
    "fan_count": 1
   },
   "posts": [
+   {
+    "id": "1664072311226566",
+    "created_time": "2026-12-08T14:30:51+0000",
+    "caption": "GOOGLE CHO CHỈ ĐƯỜNG MIỄN PHÍ, SAO HÃNG BÁN MÁY CHỈ ĐƯỜNG LẠI THU GẤP ĐÔI?\n\nNăm 2008, Garmin thu 3,49 tỷ đô, phần lớn nhờ thiết bị dẫn đường cho ô tô và di động",
+    "url": "https://www.facebook.com/reel/1664072311226566/",
+    "length_s": 59.4,
+    "case": "case07",
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 0,
+     "post_video_social_actions": {},
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "insights_error": null,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "1178779488425788",
     "created_time": "2026-12-05T21:42:22+0000",
