@@ -26,6 +26,9 @@ SPECS = {
  'case04': dict(label="CASE #04", sub="BYD × Tesla, 1995–2026", lines=[
      ("BYD", 'brand', 110), ("XƯỞNG PIN", 'white', 112), ("20 NGƯỜI", 'red', 160), ("ĐÃ VƯỢT TESLA", 'white', 112),
      ("BẰNG CÁCH NÀO?", 'q', 66), ("Chuyện bắt đầu từ năm 1995", 'when', 34)]),
+ 'case07': dict(label="CASE #07", sub="Google × Garmin, 2009–2025", lines=[
+     ("GOOGLE CHO KHÔNG", 'white', 112), ("GARMIN", 'brand', 140), ("THU GẤP ĐÔI", 'red', 160),
+     ("Chuyện bắt đầu từ năm 2009", 'when', 34)]),
  'case05': dict(label="CASE #05", sub="Temu × de minimis, 2025", lines=[
      ("1 ĐIỀU LUẬT", 'red', 140), ("LÀM SỤP ĐỔ", 'white', 120), ("ĐẾ CHẾ TEMU Ở MỸ", 'white', 100),
      ("NHƯ THẾ NÀO?", 'q', 66), ("Chuyện xảy ra năm 2025", 'when', 34)]),
