@@ -18,3 +18,6 @@ Xem `source/render.py` (SCENES) và `source/tts_scenes.py` (lời đọc phiên 
 
 ## Dựng lại
 `source/build.sh <thư_mục_wav> 1.0 <ra.mp4>` rồi `python3 thumbhook.py case08 <ra.mp4> <D cảnh 1 từ timing.json> <thư mục ra>`.
+
+## Bản giọng v2 (10/12/2026)
+Lời đọc chia thành cụm ngắn (`source/tts_scenes.py`, PHRASES), mỗi cụm tạo giọng riêng rồi nối bằng khoảng lặng 0,15–0,6 s (`source/colab_cell.py`). Bản v1 (đọc nguyên câu) bị đều giọng nên bỏ.

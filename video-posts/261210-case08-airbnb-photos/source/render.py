@@ -247,16 +247,16 @@ def s10(d, t, D, fi):
             d.text((W / 2, 870 + i * 130), ln, font=F('black', 100), fill=mix(WHITE, BG, k), anchor='mm')
 
 SCENES = [
- (s1, 6.0, ["Hãng Airbnb tăng gấp đôi doanh thu chỉ sau một tuần,", "nhờ một cái máy ảnh thuê."]),
- (s2, 9.0, ["Năm *2009,* doanh thu Airbnb chỉ khoảng *200 đô một tuần,*", "và đứng yên suốt *8 tháng.*"]),
- (s3, 11.0, ["Nhìn kỹ các tin đăng ở New York, một thứ lộ ra: *ảnh quá tệ.*", "Joe Gebbia sau này kể, toàn ảnh chụp bằng điện thoại,", "trông như ảnh rao vặt."]),
- (s4, 6.0, ["Khách phải trả tiền để ngủ nhà người lạ,", "mà chỉ có vài tấm *ảnh mờ* để tin."]),
- (s5, 10.0, ["Họ vào Y Combinator. Paul Graham gợi ý", "một cách chẳng giống công nghệ chút nào:", "tới New York, *thuê máy ảnh,* chụp lại cho từng chủ nhà."]),
- (s6, 8.0, ["Brian Chesky và Joe Gebbia bay tới New York,", "gặp từng chủ nhà và *tự tay chụp* lại căn hộ."]),
- (s7, 8.0, ["Một tuần sau, doanh thu lên *400 đô một tuần.*", "Con số nhỏ, nhưng là lần tăng đầu tiên sau hơn 8 tháng."]),
- (s8, 10.0, ["Họ không dừng ở đó. Năm *2011,* Airbnb ra chương trình", "chụp ảnh chuyên nghiệp *miễn phí* cho chủ nhà,", "với hơn *1000* nhiếp ảnh gia tự do."]),
+ (s1, 6.0, ["Hãng Airbnb tăng gấp đôi doanh thu chỉ sau một tuần.", "Nhờ một cái máy ảnh thuê."]),
+ (s2, 9.0, ["Năm *2009,* doanh thu Airbnb chỉ khoảng *200 đô một tuần.*", "Và nó đứng yên suốt *8 tháng.*"]),
+ (s3, 11.0, ["Nhìn kỹ các tin đăng ở New York, một thứ lộ ra.", "*Ảnh quá tệ.*", "Joe Gebbia sau này kể: toàn ảnh chụp bằng điện thoại,", "trông như ảnh rao vặt."]),
+ (s4, 6.0, ["Khách phải trả tiền để ngủ nhà người lạ.", "Mà chỉ có vài tấm *ảnh mờ* để tin."]),
+ (s5, 10.0, ["Họ vào Y Combinator.", "Paul Graham gợi ý một cách chẳng giống công nghệ chút nào:", "tới New York, *thuê máy ảnh,* chụp lại cho từng chủ nhà."]),
+ (s6, 8.0, ["Brian Chesky và Joe Gebbia bay tới New York.", "Gặp từng chủ nhà, và *tự tay chụp* lại căn hộ."]),
+ (s7, 8.0, ["Một tuần sau, doanh thu lên *400 đô một tuần.*", "Con số nhỏ.", "Nhưng là lần tăng đầu tiên sau hơn 8 tháng."]),
+ (s8, 10.0, ["Họ không dừng ở đó.", "Năm *2011,* Airbnb ra chương trình chụp ảnh chuyên nghiệp *miễn phí* cho chủ nhà,", "với hơn *1000* nhiếp ảnh gia tự do."]),
  (s9, 6.0, ["Theo Airbnb công bố, căn có ảnh chuyên nghiệp", "được đặt nhiều gấp *2,5 lần.*"]),
- (s10, 9.0, ["Khi khách không kiểm chứng được thứ sắp mua,", "đừng thêm tính năng. Hãy thêm *bằng chứng,*", "và bắt đầu bằng việc *tự tay làm.*"]),
+ (s10, 9.0, ["Khi khách không kiểm chứng được thứ sắp mua,", "đừng thêm tính năng.", "Hãy thêm *bằng chứng.*", "Và bắt đầu bằng việc *tự tay làm.*"]),
 ]
 
 def cue_times(cues, D, tail=0.4):
