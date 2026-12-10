@@ -49,6 +49,19 @@
       "results": {
         "facebook": "1664072311226566"
       }
+    },
+    {
+      "id": "case08",
+      "video": "video-posts/261210-case08-airbnb-photos/261210-case08-airbnb-photos_MienBac.mp4",
+      "caption_file": "video-posts/261210-case08-airbnb-photos/caption.txt",
+      "yt_title": "AIRBNB TĂNG GẤP ĐÔI DOANH THU CHỈ SAU 1 TUẦN, NHỜ 1 MÁY ẢNH THUÊ #Shorts",
+      "publish_at": "2026-12-10T21:30:00+07:00",
+      "targets": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "scheduled",
+      "cover": "video-posts/261210-case08-airbnb-photos/cover.jpg"
     }
   ]
 }
