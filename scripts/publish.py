@@ -64,7 +64,7 @@ def fb_set_thumbnail(vid, token, cover_path):
     return False
 
 
-def post_facebook(video_url, caption, cover_path=None):
+def post_facebook(video_url, caption, cover_path=None, schedule_ts=None):
     page_id, token = need("FB_PAGE_ID", "FB_PAGE_TOKEN")
     s, r, _ = http("POST", f"{GRAPH}/{page_id}/video_reels",
                    {"upload_phase": "start", "access_token": token}, form=True)
@@ -77,8 +77,10 @@ def post_facebook(video_url, caption, cover_path=None):
     if s != 200:
         raise RuntimeError(f"FB upload: {s} {r}")
     s, r, _ = http("POST", f"{GRAPH}/{page_id}/video_reels",
-                   {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                    "description": caption, "access_token": token}, form=True)
+                   dict({"upload_phase": "finish", "video_id": vid,
+                         "video_state": "SCHEDULED" if schedule_ts else "PUBLISHED",
+                         "description": caption, "access_token": token},
+                        **({"scheduled_publish_time": str(schedule_ts)} if schedule_ts else {})), form=True)
     if s != 200:
         raise RuntimeError(f"FB finish: {s} {r}")
     if cover_path:
@@ -179,7 +181,8 @@ def main():
         if item.get("status") != "scheduled":
             continue
         due = dt.datetime.fromisoformat(item["publish_at"])
-        if due > now:
+        native = bool(item.get("fb_native_schedule")) and (due - now) > dt.timedelta(minutes=11)
+        if due > now and not native:
             continue
         vpath = os.path.join(root, item["video"])
         caption = open(os.path.join(root, item["caption_file"]), encoding="utf-8").read().strip()
@@ -199,7 +202,7 @@ def main():
                 continue
             try:
                 if plat == "facebook":
-                    res[plat] = post_facebook(url, caption, cover_path)
+                    res[plat] = post_facebook(url, caption, cover_path, int(due.timestamp()) if native else None)
                 elif plat == "instagram":
                     res[plat] = post_instagram(url, caption, cover_url)
                 elif plat == "youtube":

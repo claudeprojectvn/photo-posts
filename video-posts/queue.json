@@ -61,7 +61,8 @@
       ],
       "status": "scheduled",
       "cover": "video-posts/261210-case08-airbnb-photos/cover.jpg",
-      "note": "Instagram đã xóa tài khoản (10.12.2026); FB chờ cấp lại Page token"
+      "note": "Instagram đã xóa tài khoản (10.12.2026); FB chờ cấp lại Page token",
+      "fb_native_schedule": true
     }
   ]
 }
