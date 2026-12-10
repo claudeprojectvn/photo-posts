@@ -1,0 +1,17 @@
+{
+ "collected_at": "2026-12-10T07:41:31+07:00",
+ "facebook": {
+  "page": {
+   "_error": "400 OAuthException 190: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonatin"
+  },
+  "posts": [],
+  "error": "400 OAuthException 190: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonatin"
+ },
+ "instagram": {
+  "account": {
+   "_error": "400 OAuthException 200: API access blocked."
+  },
+  "posts": [],
+  "error": "400 OAuthException 200: API access blocked."
+ }
+}
