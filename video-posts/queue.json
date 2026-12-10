@@ -57,11 +57,11 @@
       "yt_title": "AIRBNB TĂNG GẤP ĐÔI DOANH THU CHỈ SAU 1 TUẦN, NHỜ 1 MÁY ẢNH THUÊ #Shorts",
       "publish_at": "2026-12-10T21:30:00+07:00",
       "targets": [
-        "facebook",
-        "instagram"
+        "facebook"
       ],
       "status": "scheduled",
-      "cover": "video-posts/261210-case08-airbnb-photos/cover.jpg"
+      "cover": "video-posts/261210-case08-airbnb-photos/cover.jpg",
+      "note": "Instagram đã xóa tài khoản (10.12.2026); FB chờ cấp lại Page token"
     }
   ]
 }
