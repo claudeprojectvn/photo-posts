@@ -76,9 +76,12 @@
       "targets": [
         "facebook"
       ],
-      "status": "scheduled",
+      "status": "posted",
       "cover": "video-posts/261212-case09-netflix-paid-sharing/cover.jpg",
-      "fb_native_schedule": true
+      "fb_native_schedule": true,
+      "results": {
+        "facebook": "1840204330548872"
+      }
     }
   ]
 }
