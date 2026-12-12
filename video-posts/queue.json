@@ -66,6 +66,19 @@
       "results": {
         "facebook": "4612513719021695"
       }
+    },
+    {
+      "id": "case09",
+      "video": "video-posts/261212-case09-netflix-paid-sharing/261212-case09-netflix-paid-sharing_MienBac.mp4",
+      "caption_file": "video-posts/261212-case09-netflix-paid-sharing/caption.txt",
+      "yt_title": "NETFLIX SIẾT 100 TRIỆU NHÀ XEM KÉ, KHÁCH CÓ BỎ ĐI KHÔNG? #Shorts",
+      "publish_at": "2026-12-12T21:30:00+07:00",
+      "targets": [
+        "facebook"
+      ],
+      "status": "scheduled",
+      "cover": "video-posts/261212-case09-netflix-paid-sharing/cover.jpg",
+      "fb_native_schedule": true
     }
   ]
 }
