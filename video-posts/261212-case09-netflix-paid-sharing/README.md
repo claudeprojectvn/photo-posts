@@ -1,5 +1,5 @@
 # CASE #09 — Netflix siết xem ké (2022–2024)
-Giọng Anh Khôi (miền Bắc) x1.0 · 62 giây · bìa B. Trạng thái: đã hẹn FB + TikTok 21:30 12/12/2026.
+Giọng Anh Khôi (miền Bắc) x1.0 · 62 giây · bìa B. Trạng thái: đã hẹn FB + TikTok 21:00 13/12/2026.
 
 ## Nguồn
 - Q1/2022: mất 200.000 thuê bao; 222 triệu hộ trả tiền, >100 triệu hộ dùng ké: https://techcrunch.com/2022/04/19/netflix-shares-down-more-than-20-after-losing-200000-subscribers-in-first-quarter
