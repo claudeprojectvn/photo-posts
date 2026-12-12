@@ -1,0 +1,23 @@
+name: fb-reschedule
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        required: true
+      publish_at:
+        description: "ISO 8601, ví dụ 2026-12-13T21:00:00+07:00"
+        required: true
+permissions:
+  contents: read
+jobs:
+  reschedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dời giờ reel
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: python3 scripts/fb_reschedule.py "$VIDEO_ID" "$PUBLISH_AT"
