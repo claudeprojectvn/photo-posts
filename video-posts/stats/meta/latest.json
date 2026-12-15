@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-14T17:41:19+07:00",
+ "collected_at": "2026-12-15T23:44:11+07:00",
  "facebook": {
   "page": {
    "id": "1466004106599378",
@@ -17,11 +17,11 @@
     "case": "case09",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 4440,
+     "post_video_avg_time_watched": 2737,
      "post_video_social_actions": {},
-     "post_video_view_time": 8880,
-     "blue_reels_play_count": 2,
-     "fb_reels_total_plays": 3,
+     "post_video_view_time": 13687,
+     "blue_reels_play_count": 5,
+     "fb_reels_total_plays": 6,
      "fb_reels_replay_count": 1,
      "post_video_retention_graph": {
       "0": 1,
@@ -145,11 +145,11 @@
     "case": "case07",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 3984,
+     "post_video_avg_time_watched": 3953,
      "post_video_social_actions": {},
-     "post_video_view_time": 832715,
-     "blue_reels_play_count": 209,
-     "fb_reels_total_plays": 231,
+     "post_video_view_time": 834112,
+     "blue_reels_play_count": 211,
+     "fb_reels_total_plays": 233,
      "fb_reels_replay_count": 22,
      "post_video_retention_graph": {
       "0": 1,
@@ -536,13 +536,13 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 5
      },
-     "post_video_avg_time_watched": 9410,
+     "post_video_avg_time_watched": 9369,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 2070347,
-     "blue_reels_play_count": 220,
-     "fb_reels_total_plays": 234,
+     "post_video_view_time": 2070730,
+     "blue_reels_play_count": 221,
+     "fb_reels_total_plays": 235,
      "fb_reels_replay_count": 14,
      "post_video_retention_graph": {
       "0": 1,
