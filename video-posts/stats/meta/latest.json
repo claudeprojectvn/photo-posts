@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-19T09:03:20+07:00",
+ "collected_at": "2026-12-20T08:51:59+07:00",
  "facebook": {
   "page": {
    "id": "1466004106599378",
@@ -17,12 +17,12 @@
     "case": "case09",
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 6799,
+     "post_video_avg_time_watched": 5603,
      "post_video_social_actions": {},
-     "post_video_view_time": 47598,
-     "blue_reels_play_count": 7,
-     "fb_reels_total_plays": 8,
-     "fb_reels_replay_count": 1,
+     "post_video_view_time": 50434,
+     "blue_reels_play_count": 9,
+     "fb_reels_total_plays": 11,
+     "fb_reels_replay_count": 2,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
