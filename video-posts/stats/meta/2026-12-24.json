@@ -1,0 +1,17 @@
+{
+ "collected_at": "2026-12-24T10:12:57+07:00",
+ "facebook": {
+  "page": {
+   "_error": "400 OAuthException 190: Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+  },
+  "posts": [],
+  "error": "400 OAuthException 190: Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+ },
+ "instagram": {
+  "account": {
+   "_error": "400 OAuthException 190: Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+  },
+  "posts": [],
+  "error": "400 OAuthException 190: Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+ }
+}
