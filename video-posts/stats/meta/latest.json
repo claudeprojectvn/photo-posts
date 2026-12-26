@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-25T10:02:08+07:00",
+ "collected_at": "2026-12-26T09:56:35+07:00",
  "facebook": {
   "page": {
    "_error": "400 OAuthException 190: Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
